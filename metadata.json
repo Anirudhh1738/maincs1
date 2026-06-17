@@ -1,0 +1,6 @@
+{
+  "name": "Legal & Compliance Portal",
+  "description": "Premium Business Registration, Trademark, and Legal Compliance Services Platform inspired by Online Legal India, featuring Client Authentication, Support Live Chat, and Admin Management Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
